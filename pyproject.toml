@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2a-agent-trust"
+description = "Agents that prove who they are: signed A2A agent cards, single-use requests and permissions that can only shrink."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Shravan" }]
+keywords = ["a2a", "agent2agent", "ai-security", "ai-agents", "zero-trust", "multi-agent"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Security"]
+dependencies = ["pyjwt[crypto]>=2.8"]
+dynamic = ["version"]
+
+[project.scripts]
+a2a-agent-trust = "a2a_agent_trust.demo:main"
+
+[project.urls]
+Homepage = "https://github.com/shravan2705/a2a-agent-trust"
+Issues = "https://github.com/shravan2705/a2a-agent-trust/issues"
+
+[tool.setuptools]
+packages = ["a2a_agent_trust"]
+
+[tool.setuptools.dynamic]
+version = { attr = "a2a_agent_trust.__version__" }
