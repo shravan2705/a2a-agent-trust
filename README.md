@@ -143,6 +143,6 @@ a2a_agent_trust/keys.py     identities and the trust store
 a2a_agent_trust/demo.py     the nine attacks
 ```
 
-Related: [mcp-tool-guard](https://github.com/shravan2705/mcp-tool-guard) does for tools what this does for agents.
+Related: [mcp-pin-guard](https://github.com/shravan2705/mcp-pin-guard) does for tools what this does for agents.
 
 MIT licensed.
